@@ -2,6 +2,42 @@
  "entries": [
   {
    "arch": "armhf",
+   "author": "Project Midas (murkantor)",
+   "desc": "GoldenEye 007, the PC port, on the console.",
+   "id": "ge",
+   "kind": "port",
+   "launcher": "GoldenEye 007.sh",
+   "license": "MIT (Project Midas); no game data included: it reads your own ROM at every start",
+   "name": "GoldenEye 007",
+   "quality": {
+    "note": "about 15 fps in Dam (7-30)",
+    "speed": "playable"
+   },
+   "rom": {
+    "copy_as": "Data/ge007.u.z64",
+    "dest": "goldeneye",
+    "est_minutes": 1,
+    "mode": "copy",
+    "name": "GoldenEye 007 (US)",
+    "needs_disk_mb": 40,
+    "needs_ram_mb": 0,
+    "sha1": [
+     "abe01e4aeb033b6c0836819f549c791b26cfde83"
+    ],
+    "size": [
+     12582912
+    ]
+   },
+   "sha256": "417aa9bf45ae52d4ed5bf305fc698f5d2331554aeff67f5e1e29982694b5fbfe",
+   "size": 1309144,
+   "source": "https://github.com/murkantor/Project-Midas",
+   "system": "native",
+   "unpacked": 3355116,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/ge-1.0.2b-rs2.tar.zst",
+   "version": "1.0.2b-rs2"
+  },
+  {
+   "arch": "armhf",
    "author": "SpaghettiKart (HarbourMasters)",
    "desc": "Mario Kart 64, the PC port, on the console.",
    "id": "mk64",
@@ -188,6 +224,44 @@
    "unpacked": 10041023,
    "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/sf64-1-rs2.tar.zst",
    "version": "1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "sm64ex (sm64pc)",
+   "desc": "Super Mario 64, the PC port, on the console.",
+   "id": "sm64",
+   "kind": "port",
+   "launcher": "Super Mario 64.sh",
+   "license": "No licence file in the sm64ex source (built from its public source with RetroStone2 patches); no game data included: it is made from your own ROM",
+   "name": "Super Mario 64",
+   "quality": {
+    "note": "a steady 30 fps",
+    "speed": "smooth"
+   },
+   "rom": {
+    "dest": "sm64ex/res",
+    "est_minutes": 2,
+    "mode": "extract",
+    "name": "Super Mario 64 (US)",
+    "needs_disk_mb": 700,
+    "needs_ram_mb": 150,
+    "output": [
+     "base.pak"
+    ],
+    "sha1": [
+     "9bef1128717f958171a4afac3ed78ee2bb4e86ce"
+    ],
+    "size": [
+     8388608
+    ]
+   },
+   "sha256": "bb8458a62486d4291632ba71560ee35b3970ea77d6c8633f46c754e4df625ba2",
+   "size": 8938079,
+   "source": "https://github.com/sm64pc/sm64ex",
+   "system": "native",
+   "unpacked": 26456980,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/sm64-d7ca2c0-rs2.tar.zst",
+   "version": "d7ca2c0-rs2"
   },
   {
    "arch": "armhf",
