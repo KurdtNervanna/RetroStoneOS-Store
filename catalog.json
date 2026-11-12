@@ -1,0 +1,232 @@
+{
+ "entries": [
+  {
+   "arch": "armhf",
+   "author": "SpaghettiKart (HarbourMasters)",
+   "desc": "Mario Kart 64, the PC port, on the console.",
+   "id": "mk64",
+   "kind": "port",
+   "launcher": "Mario Kart 64.sh",
+   "license": "No licence file in the SpaghettiKart source (built from its public source with RetroStone2 patches); no game data included: it is made from your own ROM",
+   "name": "Mario Kart 64",
+   "quality": {
+    "note": "18-23 fps in busy races",
+    "speed": "playable"
+   },
+   "rom": {
+    "dest": "spaghettikart",
+    "est_minutes": 4,
+    "mode": "extract",
+    "name": "Mario Kart 64 (US)",
+    "needs_disk_mb": 300,
+    "needs_ram_mb": 800,
+    "output": [
+     "mk64.o2r"
+    ],
+    "sha1": [
+     "579c48e211ae952530ffc8738709f078d5dd215e"
+    ],
+    "size": [
+     12582912
+    ]
+   },
+   "sha256": "d79faa437134d07f578610f286fbd58a5f5350d3e6885d21c08d310300e827d6",
+   "size": 8037710,
+   "source": "https://github.com/HarbourMasters/SpaghettiKart",
+   "system": "native",
+   "unpacked": 23633591,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/mk64-1-rs2.tar.zst",
+   "version": "1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "2 Ship 2 Harkinian (HarbourMasters)",
+   "desc": "The Legend of Zelda: Majora's Mask, the PC port, on the console.",
+   "id": "mm",
+   "kind": "port",
+   "launcher": "Majora's Mask.sh",
+   "license": "CC0 1.0 (2 Ship 2 Harkinian repository); no game data included: it is made from your own ROM",
+   "name": "Majora's Mask",
+   "quality": {
+    "note": "about 20 fps",
+    "speed": "playable"
+   },
+   "rom": {
+    "dest": "2ship",
+    "est_minutes": 7,
+    "mode": "extract",
+    "name": "Majora's Mask (US)",
+    "needs_disk_mb": 450,
+    "needs_ram_mb": 500,
+    "output": [
+     "mm.o2r"
+    ],
+    "sha1": [
+     "d6133ace5afaa0882cf214cf88daba39e266c078"
+    ],
+    "size": [
+     33554432
+    ]
+   },
+   "sha256": "b62eccf3bb8af0ca3aaa1fb24553a8083db2e4bea563270f9414bac9816e2dc6",
+   "size": 12512959,
+   "source": "https://github.com/HarbourMasters/2ship2harkinian",
+   "system": "native",
+   "unpacked": 36441794,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/mm-5.0.1-rs2.tar.zst",
+   "version": "5.0.1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "Ship of Harkinian (HarbourMasters)",
+   "desc": "The Legend of Zelda: Ocarina of Time, the PC port, on the console (OpenGL ES 2.0).",
+   "id": "oot",
+   "kind": "port",
+   "launcher": "Ocarina of Time.sh",
+   "license": "No licence file in the Ship of Harkinian source (built from its public source with RetroStone2 patches); no game data included: it is made from your own ROM",
+   "name": "Ocarina of Time",
+   "quality": {
+    "note": "plays well with the profiler off",
+    "speed": "smooth"
+   },
+   "rom": {
+    "dest": "soh",
+    "est_minutes": 4,
+    "mode": "extract",
+    "name": "Ocarina of Time (US 1.2)",
+    "needs_disk_mb": 400,
+    "needs_ram_mb": 850,
+    "output": [
+     "oot.o2r"
+    ],
+    "sha1": [
+     "41b3bdc48d98c48529219919015a1af22f5057c2"
+    ],
+    "size": [
+     33554432
+    ]
+   },
+   "sha256": "85bc4751128f4062fba0baf63fb606fb9c06b661ec59215c1516e633212bf5ab",
+   "size": 18277431,
+   "source": "https://github.com/HarbourMasters/Shipwright",
+   "system": "native",
+   "unpacked": 58754726,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/oot-9.3.1-rs2.tar.zst",
+   "version": "9.3.1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "perfect_dark PC port (fgsfdsfgs)",
+   "desc": "Perfect Dark, the PC port, on the console.",
+   "id": "pd",
+   "kind": "port",
+   "launcher": "Perfect Dark.sh",
+   "license": "MIT (perfect_dark port); no game data included: it uses your own ROM",
+   "name": "Perfect Dark",
+   "quality": {
+    "note": "40-47 fps",
+    "speed": "smooth"
+   },
+   "rom": {
+    "copy_as": "data/pd.ntsc-final.z64",
+    "dest": "perfectdark",
+    "est_minutes": 1,
+    "mode": "copy",
+    "name": "Perfect Dark (US 1.1)",
+    "needs_disk_mb": 60,
+    "needs_ram_mb": 0,
+    "sha1": [
+     "af8788ac4d1a57260eae9c53ffe851fcf2a3319b"
+    ],
+    "size": [
+     33554432
+    ]
+   },
+   "sha256": "eedf10d10e367880df1924f8546761e319cc0797720543a450dd25ee660ba225",
+   "size": 1134085,
+   "source": "https://github.com/fgsfdsfgs/perfect_dark",
+   "system": "native",
+   "unpacked": 2407596,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/pd-1-rs3.tar.zst",
+   "version": "1-rs3"
+  },
+  {
+   "arch": "armhf",
+   "author": "Starship (HarbourMasters)",
+   "desc": "Star Fox 64, the PC port, on the console.",
+   "id": "sf64",
+   "kind": "port",
+   "launcher": "Star Fox 64.sh",
+   "license": "CC0 1.0 (Starship repository); no game data included: it is made from your own ROM",
+   "name": "Star Fox 64",
+   "quality": {
+    "note": "slows down in busy scenes",
+    "speed": "playable"
+   },
+   "rom": {
+    "dest": "starship",
+    "est_minutes": 15,
+    "mode": "extract",
+    "name": "Star Fox 64 (US 1.0 or 1.1)",
+    "needs_disk_mb": 300,
+    "needs_ram_mb": 350,
+    "output": [
+     "sf64.o2r"
+    ],
+    "sha1": [
+     "09f0d105f476b00efa5303a3ebc42e60a7753b7a",
+     "d8b1088520f7c5f81433292a9258c1184afa1457"
+    ],
+    "size": [
+     12582912
+    ]
+   },
+   "sha256": "b35a42b6c3c19a67c0ad28f74604997910d929c341efd516c105b6b8ba397056",
+   "size": 3923433,
+   "source": "https://github.com/HarbourMasters/Starship",
+   "system": "native",
+   "unpacked": 10041023,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/sf64-1-rs2.tar.zst",
+   "version": "1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "BattleShip (JRickey)",
+   "desc": "Super Smash Bros., the PC port, on the console.",
+   "id": "smash",
+   "kind": "port",
+   "launcher": "Super Smash Bros.sh",
+   "license": "MIT (BattleShip port code; the decompiled game code it builds has no explicit licence); no game data included: it is made from your own ROM",
+   "name": "Super Smash Bros.",
+   "quality": {
+    "note": "20-40 fps with frame skip",
+    "speed": "playable"
+   },
+   "rom": {
+    "dest": "smash",
+    "est_minutes": 1,
+    "mode": "extract",
+    "name": "Super Smash Bros. (US 1.0)",
+    "needs_disk_mb": 200,
+    "needs_ram_mb": 300,
+    "output": [
+     "BattleShip.o2r"
+    ],
+    "sha1": [
+     "e2929e10fccc0aa84e5776227e798abc07cedabf"
+    ],
+    "size": [
+     16777216
+    ]
+   },
+   "sha256": "cebd37771e2fda15607215373bdcf03fd080bc67fcebc0dc17c74254d7c5452f",
+   "size": 5507761,
+   "source": "https://github.com/JRickey/BattleShip",
+   "system": "native",
+   "unpacked": 12691917,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/smash-1-rs2.tar.zst",
+   "version": "1-rs2"
+  }
+ ],
+ "format": 1
+}

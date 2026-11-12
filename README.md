@@ -1,0 +1,36 @@
+# RetroStoneOS game store
+
+The catalog behind **Settings > Game store** on RetroStoneOS for the RetroStone2: native PC ports of N64 games,
+built for the console (ARM, OpenGL ES 2 on the Mali-400) from their public source code with RetroStone2 patches
+([RetroStone-Ports](https://github.com/KurdtNervanna/RetroStone-Ports)).
+
+**No game is in this repository.** The packages hold only the port programs, their own files and the tools that
+turn **your own ROM** into the game's data, on the console, when you install. The store finds the ROM in
+`roms/n64` (or on a USB drive) by its checksum and never sends it anywhere.
+
+| Game | Port | Package | Your ROM | Install time on the console |
+|---|---|---|---|---|
+| Ocarina of Time | Ship of Harkinian 9.3.1 | `oot-9.3.1-rs2` | US 1.2 | about 4 min |
+| Majora's Mask | 2 Ship 2 Harkinian 5.0.1 | `mm-5.0.1-rs2` | US | about 7 min |
+| Star Fox 64 | Starship | `sf64-1-rs2` | US 1.0 or 1.1 | about 15 min |
+| Mario Kart 64 | SpaghettiKart | `mk64-1-rs2` | US | about 4 min |
+| Super Smash Bros. | BattleShip | `smash-1-rs2` | US | under 1 min |
+| Perfect Dark | perfect_dark | `pd-1-rs3` | US 1.1 | under 1 min |
+
+## How it works
+
+* `catalog.json` lists the games; `catalog.json.sig` is its signature. The console checks it with the store key
+  built into RetroStoneOS and refuses a catalog that does not match.
+* Each entry gives the package's size and SHA-256; the console checks the download before it installs anything.
+* `files/` holds the packages (`.tar.zst`): `install/` is copied into `roms/native/`, and `extract/` runs once to
+  make the game data from your ROM, then is deleted.
+* Removing a game in the store deletes the store's files and keeps the game's saves and settings.
+
+Made with `scripts/store/make-catalog.py` (RetroStoneOS) from the packages that
+`package/make-packages.py` (RetroStone-Ports) builds.
+
+## Licences
+
+Each catalog entry names the port's licence as its repository gives it. Ship of Harkinian and SpaghettiKart have no
+licence file in their source; the game code of the decompilations has no explicit licence. The games themselves
+belong to their owners: buy them, dump your own cartridge.

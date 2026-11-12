@@ -1,0 +1,2 @@
+untrusted comment: verify with store.pub (RetroStoneOS store key)
+RWQArwxCK1FtKrhM0s3Fx3RrbTKJ4h5mN4TamrlKe4oKfa5lLXxasz85KzhOgjKbMLb/9zyWI5OHb8Rw0VVBxFDTtZKUdLDrSAo=

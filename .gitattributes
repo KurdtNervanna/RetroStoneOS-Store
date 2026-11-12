@@ -1,0 +1,3 @@
+*.tar.zst binary
+*.sig binary
+catalog.json -text
