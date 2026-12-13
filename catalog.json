@@ -2,6 +2,44 @@
  "entries": [
   {
    "arch": "armhf",
+   "author": "Earth 64 (supermochi64)",
+   "desc": "Earth 64: real places to walk, drive and fly through on the Super Mario 64 engine. Comes with 10 x 10 km of New York; more cities go in earth64/levels and are chosen on the select screen.",
+   "id": "e64",
+   "kind": "port",
+   "launcher": "Earth 64.sh",
+   "license": "MIT (Earth 64); New York level: map data (C) OpenStreetMap contributors (ODbL), Overture Maps (ODbL, CC-BY 4.0); no game data included: the Super Mario 64 data is rebuilt from your own ROM",
+   "name": "Earth 64",
+   "quality": {
+    "note": "30 fps (the game's cap), also in 10 km continuous cities",
+    "speed": "smooth"
+   },
+   "rom": {
+    "dest": "earth64",
+    "est_minutes": 1,
+    "mode": "extract",
+    "name": "Super Mario 64 (US)",
+    "needs_disk_mb": 80,
+    "needs_ram_mb": 60,
+    "output": [
+     "earth64"
+    ],
+    "sha1": [
+     "9bef1128717f958171a4afac3ed78ee2bb4e86ce"
+    ],
+    "size": [
+     8388608
+    ]
+   },
+   "sha256": "75b3cec6c923f81996e999f59fb1ffe6e6dcb75a95a0a7696c908afc6d925e97",
+   "size": 27306445,
+   "source": "https://github.com/supermochi64/earth64",
+   "system": "native",
+   "unpacked": 70748122,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/e64-d5054cf-rs1.tar.zst",
+   "version": "d5054cf-rs1"
+  },
+  {
+   "arch": "armhf",
    "author": "Project Midas (murkantor)",
    "desc": "GoldenEye 007, the PC port, on the console.",
    "id": "ge",

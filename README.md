@@ -18,9 +18,14 @@ turn **your own ROM** into the game's data, on the console, when you install. Th
 | Perfect Dark | perfect_dark | `pd-1-rs3` | US 1.1 | under 1 min |
 | GoldenEye 007 | Project Midas 1.0.2b | `ge-1.0.2b-rs2` | US | under 1 min |
 | Super Mario 64 | sm64ex | `sm64-d7ca2c0-rs2` | US | about 2 min |
+| Earth 64 | Earth 64 d5054cf | `e64-d5054cf-rs1` | Super Mario 64 US | under 1 min |
 
 Perfect Dark and GoldenEye read your ROM at every start (the store copies it into the game's folder);
 the others make their game data from it once, at install.
+
+**Earth 64** (real places, 1:1, on the Super Mario 64 engine) comes with 10 x 10 km of New York: a level whose
+ground is drawn from the map data, with no aerial photo in it. More cities go in `roms/native/earth64/levels`;
+the select screen lists them (CITY, up/down).
 
 ## How it works
 
@@ -39,3 +44,8 @@ Made with `scripts/store/make-catalog.py` (RetroStoneOS) from the packages that
 Each catalog entry names the port's licence as its repository gives it. Ship of Harkinian and SpaghettiKart have no
 licence file in their source; the game code of the decompilations has no explicit licence. The games themselves
 belong to their owners: buy them, dump your own cartridge.
+
+Earth 64's New York level: map data (c) OpenStreetMap contributors, ODbL
+([openstreetmap.org/copyright](https://www.openstreetmap.org/copyright)); buildings and land cover from Overture Maps
+Foundation (ODbL; land cover from ESA WorldCover, CC-BY 4.0); elevation from Terrain Tiles (AWS Open Data; SRTM,
+USGS and others).
