@@ -30,13 +30,13 @@
      8388608
     ]
    },
-   "sha256": "75b3cec6c923f81996e999f59fb1ffe6e6dcb75a95a0a7696c908afc6d925e97",
-   "size": 27306445,
+   "sha256": "0a3be7537c8af4b146b7dcafb71803c6e8b3c306a06c84f8321f5599e96febf7",
+   "size": 27305714,
    "source": "https://github.com/supermochi64/earth64",
    "system": "native",
-   "unpacked": 70748122,
-   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/e64-d5054cf-rs1.tar.zst",
-   "version": "d5054cf-rs1"
+   "unpacked": 70748098,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/e64-d5054cf-rs2.tar.zst",
+   "version": "d5054cf-rs2"
   },
   {
    "arch": "armhf",
