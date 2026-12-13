@@ -15,7 +15,7 @@ turn **your own ROM** into the game's data, on the console, when you install. Th
 | Star Fox 64 | Starship | `sf64-1-rs2` | US 1.0 or 1.1 | about 15 min |
 | Mario Kart 64 | SpaghettiKart | `mk64-1-rs2` | US | about 4 min |
 | Super Smash Bros. | BattleShip | `smash-1-rs2` | US | under 1 min |
-| Perfect Dark | perfect_dark | `pd-1-rs3` | US 1.1 | under 1 min |
+| Perfect Dark | perfect_dark | `pd-1-rs4` | US 1.1 | under 1 min |
 | GoldenEye 007 | Project Midas 1.0.2b | `ge-1.0.2b-rs2` | US | under 1 min |
 | Super Mario 64 | sm64ex | `sm64-d7ca2c0-rs2` | US | about 2 min |
 | Earth 64 | Earth 64 d5054cf | `e64-d5054cf-rs1` | Super Mario 64 US | under 1 min |

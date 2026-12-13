@@ -216,13 +216,13 @@
      33554432
     ]
    },
-   "sha256": "eedf10d10e367880df1924f8546761e319cc0797720543a450dd25ee660ba225",
-   "size": 1134085,
+   "sha256": "32d399ff8222204ccd31810cb78385c06d8b63aea09eecd4b19c2dcf0ff29129",
+   "size": 1133459,
    "source": "https://github.com/fgsfdsfgs/perfect_dark",
    "system": "native",
-   "unpacked": 2407596,
-   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/pd-1-rs3.tar.zst",
-   "version": "1-rs3"
+   "unpacked": 2407610,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/pd-1-rs4.tar.zst",
+   "version": "1-rs4"
   },
   {
    "arch": "armhf",
