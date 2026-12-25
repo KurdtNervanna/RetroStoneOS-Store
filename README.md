@@ -1,8 +1,7 @@
 # RetroStoneOS game store
 
 The catalog behind **Settings > Game store** on RetroStoneOS for the RetroStone2: native PC ports of N64 games,
-built for the console (ARM, OpenGL ES 2 on the Mali-400) from their public source code with RetroStone2 patches
-([RetroStone-Ports](https://github.com/KurdtNervanna/RetroStone-Ports)).
+built for the console (ARM, OpenGL ES 2 on the Mali-400) from their public source code with RetroStone2 patches.
 
 **No game is in this repository.** The packages hold only the port programs, their own files and the tools that
 turn **your own ROM** into the game's data, on the console, when you install. The store finds the ROM in
