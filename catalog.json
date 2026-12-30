@@ -226,6 +226,45 @@
   },
   {
    "arch": "armhf",
+   "author": "RetroStone-Ports",
+   "desc": "Rush 2: Extreme Racing USA, on the console. The installation translates the game's own program from your ROM and compiles it on the console, once.",
+   "id": "rush2",
+   "kind": "port",
+   "launcher": "Rush 2.sh",
+   "license": "GPL-2.0 (the port, with the sound part of mupen64plus-rsp-hle; source in the package); the compiler that comes with it for the installation: GPL-3.0 (GCC 14.3.0, binutils 2.43.1; source: ftp.gnu.org/gnu); no game code or data included: the game is made from your own ROM",
+   "name": "Rush 2",
+   "quality": {
+    "note": "30 fps (the game's cap); 26-30 with two players",
+    "speed": "smooth"
+   },
+   "rom": {
+    "dest": "rush2",
+    "est_minutes": 10,
+    "mode": "extract",
+    "name": "Rush 2: Extreme Racing USA (US)",
+    "needs_disk_mb": 150,
+    "needs_ram_mb": 350,
+    "output": [
+     "rush2.armv7",
+     "rush2.z64"
+    ],
+    "sha1": [
+     "01b0a31b1accc18061e8c85f6c5edf0dbd79f097"
+    ],
+    "size": [
+     12582912
+    ]
+   },
+   "sha256": "acdff60ee23fd5325e84e8da63cf9f35e57f8615f0c0821eb9791baff0d3703e",
+   "size": 16737055,
+   "source": "https://github.com/KurdtNervanna/RetroStoneOS-Store",
+   "system": "native",
+   "unpacked": 39344532,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/rush2-1-rs1.tar.zst",
+   "version": "1-rs1"
+  },
+  {
+   "arch": "armhf",
    "author": "Starship (HarbourMasters)",
    "desc": "Star Fox 64, the PC port, on the console.",
    "id": "sf64",
@@ -338,6 +377,45 @@
    "unpacked": 12691917,
    "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/smash-1-rs2.tar.zst",
    "version": "1-rs2"
+  },
+  {
+   "arch": "armhf",
+   "author": "RetroStone-Ports",
+   "desc": "Wave Race 64, on the console. The installation translates the game's own program from your ROM and compiles it on the console, once.",
+   "id": "waverace",
+   "kind": "port",
+   "launcher": "Wave Race 64.sh",
+   "license": "GPL-2.0 (the port, with the sound part of mupen64plus-rsp-hle; source in the package); the compiler that comes with it for the installation: GPL-3.0 (GCC 14.3.0, binutils 2.43.1; source: ftp.gnu.org/gnu); no game code or data included: the game is made from your own ROM",
+   "name": "Wave Race 64",
+   "quality": {
+    "note": "20 fps (the game's cap), also with two players",
+    "speed": "smooth"
+   },
+   "rom": {
+    "dest": "waverace",
+    "est_minutes": 12,
+    "mode": "extract",
+    "name": "Wave Race 64 (US, V1.1)",
+    "needs_disk_mb": 150,
+    "needs_ram_mb": 350,
+    "output": [
+     "waverace.armv7",
+     "waverace.z64"
+    ],
+    "sha1": [
+     "508dfc2d4caa42b6f6de5263d0aed5e44ac7966a"
+    ],
+    "size": [
+     8388608
+    ]
+   },
+   "sha256": "a10d587a52dfd614ccf9eb2b5efc7fef1401efe6ea2aaa396e23c95d63fab695",
+   "size": 16728764,
+   "source": "https://github.com/KurdtNervanna/RetroStoneOS-Store",
+   "system": "native",
+   "unpacked": 39335669,
+   "url": "https://raw.githubusercontent.com/KurdtNervanna/RetroStoneOS-Store/main/files/waverace-1-rs1.tar.zst",
+   "version": "1-rs1"
   }
  ],
  "format": 1
